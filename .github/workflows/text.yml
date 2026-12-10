@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: TomFrankly/skills/plugins/agent-loop@5aa1abbd380e1ad2fefc9675ea3f2becfb1417d9f78238772bb5f45b3d8a455b # TomFrankly/skills#3 until it merges, then main
+      - uses: TomFrankly/skills/plugins/agent-loop@8780d455ce54e4fe13fc3a18cd5a4452263d2222e388b849f4b22f6e703f8df6 # agent-loop-v0.1.0
         with:
           node-version: 24
           private: 'true'
