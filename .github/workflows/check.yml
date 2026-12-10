@@ -16,7 +16,7 @@ jobs:
         with:
           persist-credentials: false
           fetch-depth: 0
-      - uses: TomFrankly/skills/plugins/agent-loop@2d8e08ce5ea0bbe55f19e1d4884ba091bd66a566a852eaacf1b766b5642f286d # TomFrankly/skills#3 until it merges, then main
+      - uses: TomFrankly/skills/plugins/agent-loop@5aa1abbd380e1ad2fefc9675ea3f2becfb1417d9f78238772bb5f45b3d8a455b # TomFrankly/skills#3 until it merges, then main
         with:
           node-version: 24
           private: 'true'
