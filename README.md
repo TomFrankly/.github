@@ -21,6 +21,7 @@ What we learn about working this way lives in two places, never in a copy in eac
 | CI check | `agent-loop` plugin's `action.yml` | One step in the repo's workflow, pinned by commit |
 | Issue forms, PR template, CONTRIBUTING, SECURITY | This repo | GitHub uses them for every repo that has none of its own |
 | Project board: Todo, In progress, In review, Done; cards move when a PR is linked, ready or merged | One per repo, made by `setup-repo` | Its built-in workflows (turned on in the web UI) |
+| Nothing private in a public repo: no private words or personal details in files, commit messages, or issue and PR text (`agent-check private`) | `agent-loop` plugin; the words only in each repo's `PRIVATE_TERMS` secret | The CI action with `private: 'true'`, on pull requests, pushes and issue events |
 | Wiring a repo in | `setup-repo` skill | Run once per repo; again to update it |
 | The repo's own rules and commands | Its short `AGENTS.md` | Itself |
 
@@ -32,7 +33,7 @@ flowchart LR
   shared -->|GitHub defaults| forms["Issue forms and PR template, in every repo"]
 ```
 
-Design rules are separate: a design system keeps its own checker (Parasol UI's `parasol-check`).
+Design rules are separate: a design system keeps its own checker.
 The shared lints are about how code is written, whatever it draws.
 
 ## Why it's built this way
