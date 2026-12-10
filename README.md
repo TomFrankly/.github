@@ -20,6 +20,7 @@ What we learn about working this way lives in two places, never in a copy in eac
 | Hooks: what each edit added, no `git stash` | `agent-loop` plugin | The plugin, turned on by the repo's `.claude/settings.json` |
 | CI check | `agent-loop` plugin's `action.yml` | One step in the repo's workflow, pinned by commit |
 | Issue forms, PR template, CONTRIBUTING, SECURITY | This repo | GitHub uses them for every repo that has none of its own |
+| Project board: Todo, In progress, In review, Done; cards move when a PR is linked, ready or merged | One per repo, made by `setup-repo` | Its built-in workflows (turned on in the web UI) |
 | Wiring a repo in | `setup-repo` skill | Run once per repo; again to update it |
 | The repo's own rules and commands | Its short `AGENTS.md` | Itself |
 
