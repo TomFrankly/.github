@@ -1,0 +1,23 @@
+# This repo is public: nothing in its files or commit messages may hold a private word or a
+# personal detail.
+name: Check
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  private:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: TomFrankly/skills/plugins/agent-loop@8780d455ce54e4fe13fc3a18cd5a4452263d2222e388b849f4b22f6e703f8df6 # agent-loop-v0.1.0
+        with:
+          node-version: 24
+          private: 'true'
+          private-terms: ${{ secrets.PRIVATE_TERMS }}
